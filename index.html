@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+    <h1>Customer Register</h1>
+    <table>
+        <tr>
+            <td>Name</td>
+            <td><input type="text" placeholder="Name" id="name"></td>
+        </tr>
+
+        <tr>
+            <td>Address</td>
+            <td><input type="text" placeholder="Address" id="address"></td>
+        </tr>
+
+        <tr>
+            <td>Salary</td>
+            <td><input type="text" placeholder="Salary" id="salary"></td>
+        </tr>
+
+        <tr>
+            <td>Password</td>
+            <td><input type="text" placeholder="Password" id="password"></td>
+        </tr>
+ 
+        <tr>
+            <td>Salary</td>
+            <td><input type="text" placeholder="Confirm Password" id="confirm"></td>
+        </tr>
+
+    </table>
+
+    <input type="button" value="Register" id="btn" onclick="register()">
+
+    <br>
+    <hr>
+    <br>
+
+    <table border="1" width="100%" cellpadding="5px" id="customerTable">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Salary</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Saman</td>
+            <td>Panadura</td>
+            <td>3400</td>
+        </tr>
+
+    </table>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
